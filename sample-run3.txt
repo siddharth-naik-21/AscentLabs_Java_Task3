@@ -1,0 +1,97 @@
+PS C:\Users\naiks\OneDrive\Desktop\Ascentlab_tasks\AscentLabs_Java_Task3> javac taskthree.java
+PS C:\Users\naiks\OneDrive\Desktop\Ascentlab_tasks\AscentLabs_Java_Task3> java taskthree
+Campus Club Manager!!!
+1. Register a member
+2. View all members
+3. Exit
+Enter your choice
+1
+Member Registration
+Enter your name: 
+Siddharth
+Enter your age: 
+20
+Enter your Department: 
+EXTC
+Role Selection
+1. President
+2. Treasurer
+3. Volunteer
+Select your role: 
+1
+Members registered successfull!
+Campus Club Manager!!!
+1. Register a member
+2. View all members
+3. Exit
+Enter your choice
+1
+Member Registration
+Enter your name: 
+Aayush
+Enter your age: 
+20
+Enter your Department: 
+Mechanical
+Role Selection
+1. President
+2. Treasurer
+3. Volunteer
+Select your role: 
+2
+Members registered successfull!
+Campus Club Manager!!!
+1. Register a member
+2. View all members
+3. Exit
+Enter your choice
+1
+Member Registration
+Enter your name: 
+Chirag
+Enter your age: 
+20
+Enter your Department: 
+Mechanical
+Role Selection
+1. President
+2. Treasurer
+3. Volunteer
+Select your role: 
+3
+Members registered successfull!
+Campus Club Manager!!!
+1. Register a member
+2. View all members
+3. Exit
+Enter your choice
+2
+Member list
+
+ID: 1
+Name: Siddharth
+Age: 20
+Department: EXTC
+Role: President
+Description: Leads and manages the Club 
+
+ID: 2
+Name: Aayush
+Age: 20
+Department: Mechanical
+Role: Treasurer
+Description: The one who manages all the finances of the club
+
+ID: 3
+Name: Chirag
+Age: 20
+Department: Mechanical
+Role: Volunteer
+Description: Helper in all the club events
+Campus Club Manager!!!
+1. Register a member
+2. View all members
+3. Exit
+Enter your choice
+3
+Exiting
