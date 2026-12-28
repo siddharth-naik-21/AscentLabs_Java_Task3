@@ -1,0 +1,18 @@
+In task 3, I developed a Campus Club Manager using which mainly runs on console terminal. This project allows user to register a member in the college club by 
+entering the name, age and department then the student selects the role such as President, Treasurer or Volunteer.  
+Each member gets a ID number and rest of their information is displayed.
+
+In this task I get to introduced the OOP concept I learned about inheritance, constructors and method overriding.
+The main difficulty was how to share the common member information to other classes so that I don't have to write the same code again and again. 
+It got fixed by creating a parent class named Member which contain common fields or attributes and a constructor then created the separate classes (roles) that 
+inherit from member class. 
+
+I learned about the 'super' key word which passes the member details to constructor of parent class. I learned about overriding it helped in maintaining the 
+structure without any disturbance and helped in role assigning and description.
+
+I learned about the concept name Arraylist which stores multiple registrations.
+I also got confused about how objects of different child classes could be stored in a single Arraylist. Learning that all three classes inherit from Member helped 
+me understand how a parent-class reference can hold child class objects.
+
+Hence the task helped me to understand OOP but more practice is needed for further understanding of the concepts
+to build applications using Java 
